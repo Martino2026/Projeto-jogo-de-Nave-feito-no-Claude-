@@ -1,6 +1,6 @@
 /* Cache-first: depois da primeira visita o jogo abre sem internet.
    Ao alterar qualquer arquivo, aumente a versao. */
-const VERSION = 'vanguarda-v1';
+const VERSION = 'vanguarda-v2';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
